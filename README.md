@@ -1,71 +1,90 @@
-<h1 align="center">👋 Hello, I'm Diya Kotru</h1>
-<h3 align="center">💻 Aspiring Developer | AI & Web Enthusiast | Open Source Contributor</h3>
+# Hey there! 👋 I'm Diya Kotru
+
+### Software Developer | CSE Undergrad @ IGDTUW | Problem Solver
+
+I enjoy building things, exploring new technologies, and turning ideas into real-world applications. Currently exploring Backend Engineering and AI.
+
+\
+---
+
+## A little more about me...
+
+```javascript
+const diya = {
+    pronouns: "she/her",
+    education: "B.Tech CSE @ IGDTUW",
+
+    currentlyLearning: [
+        "Backend Development",
+        "System Design",
+        "Artificial Intelligence",
+        "Data Structures & Algorithms"
+    ],
+
+    languages: [
+        "Java", "Python", "JavaScript",
+        "C++", "SQL"
+    ],
+
+    backend: [
+        "Node.js", "Express.js",
+        "MongoDB", "PostgreSQL", "Firebase"
+    ],
+
+    tools: [
+        "Git", "GitHub", "Postman",
+        "VS Code", "Figma", "Android Studio"
+    ],
+
+    interests: [
+        "Backend Engineering",
+        "Building Real-world Products",
+        "AI/ML",
+        "Open Source",
+        "Hackathons"
+    ],
+
+    funFact: "I love turning random ideas into projects!"
+};
+```
+---
+
+## ⚡ What I've been up to
+- 🚀 Built projects used by 80+ students.
+- 🌱 Exploring backend engineering and scalable applications.
+- 🔍 Experimenting with AI, RAG and intelligent applications.
+- 🤝 Contributing to open source and participating in hackathons.
+---
+
+## 🧰 Languages & Tools
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=java,python,cpp,js,kotlin,html,css,nodejs,express,mongodb,postgres,firebase,git,github,postman,vscode,androidstudio,figma&perline=9](https://skillicons.dev/icons?i=java,python,cpp,js,kotlin,html,css,nodejs,express,mongodb,postgres,firebase,git,github,postman,vscode,androidstudio,figma\&perline=9)" /> \</p>
 
 ---
 
-### 🧭 About Me
-I am a passionate and dedicated developer focused on building impactful digital solutions.  
-I enjoy learning new technologies, solving real-world problems, and contributing to meaningful projects.  
-Currently, I am enhancing my skills in **Data Structures and Algorithms**, **Web Development**, and exploring **Artificial Intelligence** and **Open Source Collaboration**.  
+## 🚀 Things I've Built
+
+| Project             | Description                                            |
+| ------------------- | ------------------------------------------------------ |
+| **Campus Catalyst** | Campus engagement platform used by 80+ students        |
+| **Lost2Found**      | MERN-based lost and found platform managing 100+ items |
+| **FemAware**        | Women's healthcare and educational platform            |
+| **Smart Helmet**    | IoT-based worker safety and accident detection system  |
 
 ---
 
-## 🛠️ Tech Stack
+## 📈 GitHub Analytics
 
-<p align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+\<p align="center"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-## ✨ Open Source Contributions
+## 🌐 Let's Connect!
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=diyakotru&theme=tokyo-night&hide_border=true" />
-</p>
+Always happy to connect with developers, exchange ideas, collaborate on projects and learn something new.
 
-I actively participate in open-source communities, contributing to repositories and initiatives that promote collaboration and innovation.  
-- Participated in **GSSOC’25** and similar open-source programs  
-- Contributed to projects in **Web Applications**, **Documentation**, and **Issue Resolution**  
-- Always eager to collaborate and learn from developers worldwide  
+\
 
----
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=diyakotru&theme=tokyonight" />
-</p>
-
----
-
-## 🌐 Connect With Me
-<p align="center">
-  <a href="https://github.com/diyakotru">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/diya-kotru-9059a2322/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:diyakotru137@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-⭐ *“Striving for excellence through learning, collaboration, and innovation.”*
+\<p align="center">   \<i>"Building things, breaking things, learning things. Repeat."\</i> ✨ \</p>
