@@ -1,7 +1,5 @@
 # Hey there! 👋 I'm Diya Kotru
 
-### Code, Create & Innovate | CSE @ IGDTUW
-
 I enjoy building things, exploring new technologies, and turning ideas into real-world applications. Currently exploring Backend Engineering and AI.
 
 ---
