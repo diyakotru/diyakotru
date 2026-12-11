@@ -50,16 +50,9 @@ const diya = {
 ---
 
 ## ⚡ What I've been up to
-- 🚀 Built projects used by 80+ students.
 - 🌱 Exploring backend engineering and scalable applications.
 - 🔍 Experimenting with AI, RAG and intelligent applications.
 - 🤝 Contributing to open source and participating in hackathons.
-
----
-
-## 🧰 Languages & Tools
-
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=java,python,cpp,js,kotlin,html,css,nodejs,express,mongodb,postgres,firebase,git,github,postman,vscode,androidstudio,figma&perline=9](https://skillicons.dev/icons?i=java,python,cpp,js,kotlin,html,css,nodejs,express,mongodb,postgres,firebase,git,github,postman,vscode,androidstudio,figma\&perline=9)" /> \</p>
 
 ---
 
@@ -74,16 +67,20 @@ const diya = {
 
 ---
 
-## 📈 GitHub Analytics
-
-\<p align="center"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
-
----
-
 ## 🌐 Let's Connect!
 
 Always happy to connect with developers, exchange ideas, collaborate on projects and learn something new.
 
-\<p align="center">   \<i>"Building things, breaking things, learning things. Repeat."\</i> ✨ \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/diya-kotru-9059a2322/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:kotrudiya@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>"Building things, breaking things, learning things. Repeat." ✨</i>
+</p>
+
